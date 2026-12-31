@@ -1,0 +1,8 @@
+; Standalone GameQA smoke example (no production assets)
+config_version=5
+
+[application]
+config/name="GameQA Smoke Example"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
